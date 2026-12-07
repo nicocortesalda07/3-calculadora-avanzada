@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculadora de ejercicios de matemáticas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tema.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="hero">
+    <section>
+      <span class="pildora"><span class="punto"></span>Matemáticas · ADSO</span>
+      <h1>Resuelve ejercicios <span class="titulo-grad">sin límites.</span></h1>
+      <p class="lead">Las fórmulas trabajadas en formación en un solo lugar. Elige un ejercicio, escribe los datos y obtén el resultado al instante.</p>
+
+      <div class="acciones">
+        <a class="boton" href="#ejercicios">Explorar ejercicios</a>
+      </div>
+
+      <div class="stats">
+        <div><strong data-contar="9">0</strong><span>Ejercicios</span></div>
+        <div><strong id="stat-calculos">0</strong><span>Cálculos hechos</span></div>
+        <div><strong data-contar="4">0</strong><span>Categorías</span></div>
+      </div>
+    </section>
+
+    <section class="cluster" aria-hidden="true">
+      <article class="tarjeta flota mini m1" data-tilt>
+        <span class="badge">Geometría</span>
+        <p class="formula-grande">π · r²</p>
+        <small>Área del círculo</small>
+      </article>
+      <article class="tarjeta flota mini m2" style="--d:-2s" data-tilt>
+        <span class="badge">Álgebra</span>
+        <p class="formula-grande">ax² + bx + c</p>
+        <small>Ecuación cuadrática</small>
+      </article>
+      <article class="tarjeta flota mini m3" style="--d:-4s" data-tilt>
+        <span class="badge">Aritmética</span>
+        <p class="formula-grande">n!</p>
+        <small>Factorial</small>
+      </article>
+    </section>
+  </header>
+
+  <section class="zona" id="ejercicios">
+    <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    <main id="lista-ejercicios" class="ejercicios"></main>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Nicolas Cortes Aldana — Aprendiz ADSO</p>
+  </footer>
+
+  <script src="js/efectos.js"></script>
+  <script src="js/formulas.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

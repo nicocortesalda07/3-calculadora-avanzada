@@ -1,0 +1,80 @@
+/* Estilos propios de la calculadora de matemáticas (el tema general está en tema.css) */
+
+/* Tarjetas decorativas del encabezado */
+.cluster { position: relative; min-height: 380px; }
+.mini { position: absolute; width: 260px; padding: 1.2rem; }
+.mini small { color: var(--suave); }
+.formula-grande {
+  margin: 0.8rem 0 0.2rem;
+  font-size: 1.9rem;
+  font-weight: 700;
+  background: var(--grad);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: brillo 5s linear infinite;
+}
+.m1 { top: 0; left: 6%; rotate: -5deg; }
+.m2 { top: 120px; right: 0; rotate: 4deg; }
+.m3 { top: 250px; left: 14%; rotate: -2deg; }
+
+@media (max-width: 900px) {
+  .cluster { display: none; }
+}
+
+/* Filtros */
+.zona { max-width: 1200px; margin: 0 auto; padding: 1rem 1.5rem 3rem; }
+.filtros { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-bottom: 1.5rem; }
+.filtro {
+  padding: 0.5rem 1.1rem;
+  font: inherit;
+  font-size: 0.9rem;
+  color: var(--texto);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--borde);
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.filtro:hover { border-color: var(--cian); }
+.filtro.activo {
+  color: #04222a;
+  font-weight: 700;
+  background: var(--cian);
+  border-color: var(--cian);
+  box-shadow: 0 0 18px rgba(34, 229, 255, 0.45);
+}
+
+/* Ejercicios */
+.ejercicios {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 1.4rem;
+}
+.ejercicio { padding: 1.4rem; }
+.ejercicio.oculta { display: none; }
+.ejercicio h2 { margin: 0.9rem 0 0.2rem; font-size: 1.2rem; }
+.formula { margin: 0 0 1rem; color: var(--amarillo); font-family: "Courier New", monospace; font-size: 0.95rem; }
+
+label { display: block; margin-bottom: 0.7rem; font-size: 0.85rem; color: var(--suave); }
+input {
+  display: block;
+  width: 100%;
+  margin-top: 0.3rem;
+  padding: 0.65rem 0.9rem;
+  font: inherit;
+  color: var(--texto);
+  background: rgba(5, 5, 12, 0.7);
+  border: 1px solid var(--borde);
+  border-radius: 10px;
+}
+input:focus { outline: none; border-color: var(--cian); box-shadow: 0 0 0 3px rgba(34, 229, 255, 0.2); }
+
+.ejercicio .boton { width: 100%; justify-content: center; margin-top: 0.4rem; padding: 0.75rem; }
+
+.salida { min-height: 1.6rem; margin: 0.9rem 0 0; font-weight: 700; color: var(--verde); }
+.salida.pop { animation: pop 0.35s ease-out; }
+.salida.error { color: #ff6b6b; font-weight: 400; }
+
+footer { text-align: center; padding: 2rem 1rem; color: var(--suave); font-size: 0.9rem; }
